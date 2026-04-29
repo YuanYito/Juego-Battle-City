@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tank Battle - Minijuego</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="overlay">
+        <h1>TANK BATTLE</h1>
+        <p>Destruye los 6 tanques enemigos para ganar</p>
+        <p>Protege tu base (la bandera en el centro inferior)</p>
+        <br>
+        <p><b>J1:</b> WASD para mover | ESPACIO para disparar</p>
+        <p><b>J2:</b> Flechas para mover | Click izq para disparar</p>
+        <br>
+        <p>🟡 Más velocidad &nbsp; 🔵 Escudo &nbsp; 🔴 Disparo rápido</p>
+        <p>⚪ Disparo potente &nbsp; 💚 Vida extra</p>
+        <button class="btn" id="btnStart1">▶ 1 JUGADOR</button>
+        <button class="btn p2btn" id="btnStart2">▶▶ 2 JUGADORES</button>
+    </div>
+
+    <div id="gameWrapper">
+        <canvas id="canvas" width="520" height="520"></canvas>
+        <div id="sidebar">
+            <div class="panel">
+                <h3>Puntos</h3>
+                <div id="scoreDisplay">0</div>
+            </div>
+            <div class="panel">
+                <h3>J1 Vidas</h3>
+                <div class="lives-row" id="livesP1"></div>
+            </div>
+            <div class="panel" id="panelP2" style="display:none">
+                <h3>J2 Vidas</h3>
+                <div class="lives-row" id="livesP2"></div>
+            </div>
+            <div class="panel">
+                <h3>Enemigos</h3>
+                <div class="lives-row" id="enemiesLeft"></div>
+            </div>
+            <div class="panel">
+                <h3>Power Ups</h3>
+                <div id="powerupDisplay"></div>
+            </div>
+            <div class="panel" style="font-size:10px; color:#888; line-height:1.6">
+                <b style="color:#aaa">CONTROLES</b><br>
+                J1: WASD+SPACE<br>
+                J2: Flechas+Click
+            </div>
+        </div>
+    </div>
+    <div id="reviveMsg">J2: pulsa ESPACIO para resucitar a J1 (te costará 1 vida)</div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
